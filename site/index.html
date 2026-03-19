@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>QuantumShield PQC Snap — Install for MetaMask Flask</title>
+<title>QShield PQC Snap — Install for MetaMask Flask</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -83,7 +83,7 @@ footer a { color:var(--accent); text-decoration:none; }
 <body>
 <div class="container">
 
-<h1>QuantumShield <span>PQC Snap</span></h1>
+<h1>QShield <span>PQC Snap</span></h1>
 <p class="sub">Post-quantum ML-DSA-65 signatures for MetaMask Flask</p>
 
 <!-- Status -->
@@ -97,7 +97,7 @@ footer a { color:var(--accent); text-decoration:none; }
   <h2>Install Snap</h2>
   <p>This Snap adds NIST FIPS 204 ML-DSA-65 post-quantum cryptography to MetaMask. Generate quantum-resistant key pairs, create hybrid (ECDSA + ML-DSA-65) signatures, and verify PQC signatures — all from within MetaMask.</p>
   <div class="actions">
-    <button id="btnInstall" class="btn btn-primary" disabled onclick="installSnap()">Install QuantumShield Snap</button>
+    <button id="btnInstall" class="btn btn-primary" disabled onclick="installSnap()">Install QShield Snap</button>
     <button id="btnInfo" class="btn btn-outline btn-sm" disabled onclick="getSnapInfo()">Check Info</button>
   </div>
   <div id="log" class="log"></div>
@@ -117,7 +117,7 @@ footer a { color:var(--accent); text-decoration:none; }
     <div class="step">
       <div class="step-num">2</div>
       <div class="step-content">
-        <h3>Click "Install QuantumShield Snap"</h3>
+        <h3>Click "Install QShield Snap"</h3>
         <p>MetaMask will ask you to approve the Snap permissions: key storage, dialog prompts, and notifications.</p>
       </div>
     </div>
@@ -131,7 +131,7 @@ footer a { color:var(--accent); text-decoration:none; }
     <div class="step">
       <div class="step-num">4</div>
       <div class="step-content">
-        <h3>Use with QuantumShield L2</h3>
+        <h3>Use with QShield L2</h3>
         <p>Connect to <a href="/wallet/">Web Wallet</a> or <a href="/dapp/">dApp</a> to use your PQC keys for quantum-resistant transactions on Chain 42069.</p>
       </div>
     </div>
@@ -193,9 +193,9 @@ footer a { color:var(--accent); text-decoration:none; }
 <div class="card">
   <h2>For Developers</h2>
   <p>Install via npm or connect programmatically:</p>
-  <pre style="background:#000;padding:16px;border-radius:10px;font-family:'Space Mono',monospace;font-size:13px;color:var(--cyan);overflow-x:auto;margin-top:12px;"><code>npm i @quantumshield-js/snap</code></pre>
+  <pre style="background:#000;padding:16px;border-radius:10px;font-family:'Space Mono',monospace;font-size:13px;color:var(--cyan);overflow-x:auto;margin-top:12px;"><code>npm i @qshield-js/snap</code></pre>
   <pre style="background:#000;padding:16px;border-radius:10px;font-family:'Space Mono',monospace;font-size:12px;color:var(--dim);overflow-x:auto;margin-top:12px;line-height:1.6;"><code><span style="color:#7c4dff">// Connect from your dApp</span>
-<span style="color:var(--text)">const snapId = 'npm:@quantumshield-js/snap';</span>
+<span style="color:var(--text)">const snapId = 'npm:@qshield-js/snap';</span>
 <!--<span style="color:var(&#45;&#45;text)">const snapId = 'local:http://localhost:8000';</span>-->
 
 <span style="color:var(--text)">await window.ethereum.request({</span>
@@ -214,13 +214,13 @@ footer a { color:var(--accent); text-decoration:none; }
 </div>
 
 <footer>
-  <a href="/">QuantumShield L2</a> &middot; <a href="/wallet/">Wallet</a> &middot; <a href="/dapp/">dApp</a> &middot; <a href="https://github.com/liveplex-cpu/quantumshield-l2" target="_blank">GitHub</a>
+  <a href="/">QShield L2</a> &middot; <a href="/wallet/">Wallet</a> &middot; <a href="/dapp/">dApp</a> &middot; <a href="https://github.com/liveplex-cpu/qshield-l2" target="_blank">GitHub</a>
 </footer>
 
 </div>
 
 <script>
-const SNAP_ID = 'npm:@quantumshield-js/snap';
+const SNAP_ID = 'npm:@qshield-js/snap';
 // const SNAP_ID = "local:http://localhost:8000";
 let snapInstalled = false;
 
@@ -258,7 +258,7 @@ async function detectFlask() {
         snapInstalled = true;
         bar.className = 'status-bar ok';
         dot.className = 'dot green';
-        txt.textContent = `QuantumShield Snap installed (v${snaps[SNAP_ID].version})`;
+        txt.textContent = `QShield Snap installed (v${snaps[SNAP_ID].version})`;
         enableButtons(true);
         return;
       }
@@ -284,7 +284,7 @@ async function detectFlask() {
 
 function enableButtons(installed) {
   document.getElementById('btnInstall').disabled = false;
-  document.getElementById('btnInstall').textContent = installed ? 'Reinstall Snap' : 'Install QuantumShield Snap';
+  document.getElementById('btnInstall').textContent = installed ? 'Reinstall Snap' : 'Install QShield Snap';
   document.getElementById('btnInfo').disabled = !installed;
   document.getElementById('btnGenKey').disabled = !installed;
   document.getElementById('btnListKeys').disabled = !installed;
@@ -306,7 +306,7 @@ async function installSnap() {
     // Update status
     document.getElementById('statusBar').className = 'status-bar ok';
     document.getElementById('statusDot').className = 'dot green';
-    document.getElementById('statusText').textContent = 'QuantumShield Snap installed!';
+    document.getElementById('statusText').textContent = 'QShield Snap installed!';
   } catch(e) {
     addLog('log', 'Installation failed: ' + e.message, 'err');
   }

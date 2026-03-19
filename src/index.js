@@ -1,4 +1,4 @@
-// QuantumShield PQC Snap — ML-DSA-65 Hybrid Signatures for MetaMask
+// QShield PQC Snap — ML-DSA-65 Hybrid Signatures for MetaMask
 //
 // This Snap adds post-quantum cryptography support to MetaMask:
 //   - ML-DSA-65 (FIPS 204) key pair generation
@@ -317,7 +317,7 @@ export const onRpcRequest = async ({ origin, request }) => {
     case 'qs_getInfo': {
       const state = await getState();
       return {
-        name: 'QuantumShield PQC Snap',
+        name: 'QShield PQC Snap',
         version: '0.1.0',
         algorithm: 'ML-DSA-65',
         standard: 'NIST FIPS 204',
@@ -411,7 +411,7 @@ export const onRpcRequest = async ({ origin, request }) => {
 
       // Integrity check: sign a test message and verify
       const testMsg = new Uint8Array(32);
-      testMsg[0] = 0x51; // 'Q' for QuantumShield
+      testMsg[0] = 0x51; // 'Q' for QShield
       testMsg[1] = 0x53; // 'S'
       const testSig = ml_dsa65.sign(testMsg, secBytes);
       if (!ml_dsa65.verify(testSig, testMsg, pubBytes)) {

@@ -1,4 +1,4 @@
-// QuantumShield Snap — Unit Tests
+// QShield Snap — Unit Tests
 import { describe, it, expect } from 'vitest';
 import { ml_dsa65 } from '@noble/post-quantum/ml-dsa.js';
 

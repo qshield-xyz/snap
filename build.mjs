@@ -1,4 +1,4 @@
-// QuantumShield Snap — Build script (esbuild)
+// QShield Snap — Build script (esbuild)
 import { build } from 'esbuild';
 
 await build({

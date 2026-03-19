@@ -1,7 +1,7 @@
 {
-  "name": "@quantumshield-js/snap",
+  "name": "@qshield-js/snap",
   "version": "0.1.5",
-  "description": "QuantumShield PQC Snap — ML-DSA-65 hybrid signatures for MetaMask. Post-quantum cryptography for QuantumShield L2.",
+  "description": "QShield PQC Snap — ML-DSA-65 hybrid signatures for MetaMask. Post-quantum cryptography for QShield L2.",
   "type": "module",
   "main": "dist/bundle.js",
   "files": [
@@ -18,21 +18,21 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/quantumshield-xyz/snap.git",
+    "url": "https://github.com/qshield-xyz/snap.git",
     "directory": "snap"
   },
-  "homepage": "https://quantumshield.xyz/snap/",
+  "homepage": "https://qshield.xyz/snap/",
   "keywords": [
     "metamask",
     "snap",
     "post-quantum",
     "ml-dsa",
     "pqc",
-    "quantumshield",
+    "qshield",
     "fips-204",
     "quantum-resistant"
   ],
-  "author": "QuantumShield",
+  "author": "QShield",
   "license": "MIT",
   "dependencies": {
     "@noble/post-quantum": "^0.5.4"
