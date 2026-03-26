@@ -1,6 +1,6 @@
 {
   "name": "@qshield-js/snap",
-  "version": "0.1.5",
+  "version": "0.0.1",
   "description": "QShield PQC Snap — ML-DSA-65 hybrid signatures for MetaMask. Post-quantum cryptography for QShield L2.",
   "type": "module",
   "main": "dist/bundle.js",

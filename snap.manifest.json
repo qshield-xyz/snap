@@ -1,5 +1,5 @@
 {
-  "version": "0.1.5",
+  "version": "0.0.1",
   "description": "QShield PQC Snap — ML-DSA-65 (FIPS 204) hybrid signatures for MetaMask. Generates post-quantum key pairs and creates ECDSA + ML-DSA-65 hybrid signatures for QShield L2.",
   "proposedName": "QShield PQC",
   "repository": {
@@ -8,7 +8,7 @@
     "directory": "snap"
   },
   "source": {
-    "shasum": "b9iaMZN7D9Bv2hUqTv7+/Hfn/5K0YRXMKyegKoXPtSM=",
+    "shasum": "OBxsQKREtsAXscpYE6GUgWrHaNd+qFkUeORFJTVevoY=",
     "location": {
       "npm": {
         "filePath": "dist/bundle.js",
